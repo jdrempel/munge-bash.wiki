@@ -8,9 +8,9 @@ This is an attempt at making modding for Pandemic's Star Wars Battlefront II (20
 
 Because I am a Linux user who wants to be able to mod SWBFII/05 in an environment that I'm comfortable working in. I don't hate Windows, but between the two I greatly prefer developing on Linux. Hopefully other people will find this useful too, but if not that's okay.
 
-**How does it work?**
+It turns out that SWBFII (the game client) runs fine on Linux under Steam Proton. The executables that make up the foundation of the modtools also run fine on Linux, under Wine. The problem lies in the thousands of lines of Windows batch scripts that tell those modtools executables what operations to perform. For some reason they don't work correctly in Wine, and this is the reason why running the Visual Munge executable (the main modtools GUI tool found in the `data_ABC/_BUILD` directory) fails.
 
-It turns out that SWBFII (the game client) runs fine on Linux under Steam Proton. The executables that make up the foundation of the modtools run fine on Linux using Wine. The problem lies in the thousands of lines of Windows batch scripts that tell those modtools executables what operations to perform. For some reason they don't work correctly in Wine, and this is the reason why running the Visual Munge executable (the main modtools GUI tool found in the `data_ABC/_BUILD` directory) fails.
+**How does it work?**
 
 This project aims to replace all of the batch scripts with bash scripts that perform exactly the same functions. It's not a very creative solution, I know, but I view it as a way for me to learn the existing system so that I can potentially improve or extend it in the future if desired.
 
