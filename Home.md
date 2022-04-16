@@ -2,11 +2,11 @@ Welcome to the munge-bash wiki!
 
 **What is this project?**
 
-This is an attempt at making modding for Pandemic's Star Wars Battlefront II (2005) accessible to users of Linux systems.
+This is an attempt at making modding for Pandemic's Star Wars Battlefront II (2005) accessible to users of Linux systems by adding bash scripts that run all of the munge/clean operations.
 
 **Why though?**
 
-Because I am a Linux user who wants to be able to mod SWBFII/05 in an environment that I'm comfortable working in. I don't hate Windows, but between the two I greatly prefer developing on Linux.
+Because I am a Linux user who wants to be able to mod SWBFII/05 in an environment that I'm comfortable working in. I don't hate Windows, but between the two I greatly prefer developing on Linux. Hopefully other people will find this useful too, but if not that's okay.
 
 **How does it work?**
 
